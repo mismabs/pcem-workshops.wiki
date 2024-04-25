@@ -1,9 +1,9 @@
 # PCEM Convention Workshop 2024
-
-## Triage Workshop
 ### Workshop Presentations:
 * [Automatic Speech Recognition Workshop Presentation](https://github.com/mismabs/pcem-workshops/blob/4ed20b6bf6160c27b704a27011c1fa974995dd72/presentations/%5BPMEC%5D%20Automatic%20Speech%20Recognition%20Workshop%20by%20NMI%20Preprint.pdf)
 * [Triage Workshop Presentation](https://github.com/mismabs/pcem-workshops/blob/4ed20b6bf6160c27b704a27011c1fa974995dd72/presentations/%5BPMEC%5D%20Triage%20Workshop%20by%20NMI%20Preprint.pdf)
+
+## Triage Workshop
 ![PCEM2024_WorkshopPoster_Triage](https://github.com/mismabs/pcem-workshops/assets/13328900/d15277e8-9dd4-4d99-9b13-4f93775cc437)
 
 ## Automatic Speech Recognition Workshop
