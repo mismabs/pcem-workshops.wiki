@@ -11,6 +11,6 @@ We've uploaded several pre-reading materials you can check out to have a quick l
 * Workshop: [Automatic Speech Recognition Workshop Presentation](https://github.com/mismabs/pcem-workshops/blob/4ed20b6bf6160c27b704a27011c1fa974995dd72/presentations/%5BPMEC%5D%20Automatic%20Speech%20Recognition%20Workshop%20by%20NMI%20Preprint.pdf)
 * Pre-reading Material: [Introduction to NLP](https://github.com/mismabs/pcem-workshops/blob/4ed20b6bf6160c27b704a27011c1fa974995dd72/reading_materials/Introduction%20to%20NLP.pdf)
 
-<img src="https://github.com/mismabs/pcem-workshops/assets/13328900/928c4476-cfba-4c95-bb82-b78dec9fe2a1" width="48">
+<img src="https://github.com/mismabs/pcem-workshops/assets/13328900/928c4476-cfba-4c95-bb82-b78dec9fe2a1" width=50% height=50%>
 
 
